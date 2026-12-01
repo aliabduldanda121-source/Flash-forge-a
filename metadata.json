@@ -1,0 +1,6 @@
+{
+  "name": "FlashForge",
+  "description": "Universal Android ROM and firmware flashing utility featuring USB OTG Fastboot host flashing, binary package and boot image inspection, device bootloader telemetry, and OEM runbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
